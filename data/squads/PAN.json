@@ -3,7 +3,7 @@
   "team": "Panama",
   "espnTeamId": 2659,
   "copa": 2026,
-  "atualizadoEm": "2026-11-16T14:40:59.293Z",
+  "atualizadoEm": "2026-11-23T17:17:37.573Z",
   "jogadores": [
     {
       "nome": "Luis Mejía",
@@ -42,9 +42,9 @@
     },
     {
       "nome": "Andrés Andrade",
-      "posicao": "Meio-campista",
+      "posicao": "Defensor",
       "numero": 16,
-      "idade": 37,
+      "idade": 28,
       "foto": "https://r2.thesportsdb.com/images/media/player/thumb/pgbqmf1769545609.jpg"
     },
     {
@@ -167,9 +167,9 @@
     },
     {
       "nome": "Tomás Rodríguez",
-      "posicao": "Atacante",
+      "posicao": "Meio-campista",
       "numero": 9,
-      "idade": 27,
+      "idade": 24,
       "foto": "https://r2.thesportsdb.com/images/media/player/thumb/1a45ue1779820732.jpg"
     },
     {

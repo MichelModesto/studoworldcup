@@ -3,7 +3,7 @@
   "team": "Cape Verde",
   "espnTeamId": 2597,
   "copa": 2026,
-  "atualizadoEm": "2026-11-16T14:40:51.215Z",
+  "atualizadoEm": "2026-11-23T17:17:28.456Z",
   "jogadores": [
     {
       "nome": "Vozinha",
@@ -99,7 +99,7 @@
       "nome": "Jamiro Monteiro",
       "posicao": "Meio-campista",
       "numero": 10,
-      "idade": 32,
+      "idade": 33,
       "foto": "https://r2.thesportsdb.com/images/media/player/thumb/nr9slg1652709187.jpg"
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "nome": "Telmo Arcanjo",
-      "posicao": "Meio-campista",
+      "posicao": "Atacante",
       "numero": 18,
       "idade": 25,
       "foto": "https://www.thesportsdb.com/images/media/player/thumb/xmlj981779126504.jpg"

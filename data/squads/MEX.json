@@ -3,7 +3,7 @@
   "team": "Mexico",
   "espnTeamId": 203,
   "copa": 2026,
-  "atualizadoEm": "2026-11-16T14:40:37.871Z",
+  "atualizadoEm": "2026-11-23T17:17:14.850Z",
   "jogadores": [
     {
       "nome": "Guillermo Ochoa",
@@ -119,9 +119,9 @@
     },
     {
       "nome": "Brian Gutiérrez",
-      "posicao": "Meio-campista",
+      "posicao": "Defensor",
       "numero": 26,
-      "idade": 23,
+      "idade": 19,
       "foto": "https://r2.thesportsdb.com/images/media/player/thumb/xvievy1641399205.jpg"
     },
     {
