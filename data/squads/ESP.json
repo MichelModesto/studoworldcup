@@ -3,7 +3,7 @@
   "team": "Spain",
   "espnTeamId": 164,
   "copa": 2026,
-  "atualizadoEm": "2026-11-23T17:17:27.981Z",
+  "atualizadoEm": "2026-11-30T18:16:38.585Z",
   "jogadores": [
     {
       "nome": "David Raya",
@@ -113,7 +113,7 @@
       "nome": "Pedri",
       "posicao": "Meio-campista",
       "numero": 20,
-      "idade": 23
+      "idade": 24
     },
     {
       "nome": "Martín Zubimendi",
