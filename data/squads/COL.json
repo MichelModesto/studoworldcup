@@ -3,7 +3,7 @@
   "team": "Colombia",
   "espnTeamId": 208,
   "copa": 2026,
-  "atualizadoEm": "2026-11-30T18:16:45.395Z",
+  "atualizadoEm": "2026-12-07T18:22:28.631Z",
   "jogadores": [
     {
       "nome": "David Ospina",
@@ -30,7 +30,7 @@
       "nome": "Daniel Muñoz",
       "posicao": "Defensor",
       "numero": 2,
-      "idade": 20,
+      "idade": 30,
       "foto": "https://www.thesportsdb.com/images/media/player/thumb/bb6uua1779766697.jpg"
     },
     {
@@ -170,7 +170,7 @@
       "nome": "Luis Suárez",
       "posicao": "Atacante",
       "numero": 25,
-      "idade": 28
+      "idade": 29
     },
     {
       "nome": "Andrés Gómez",

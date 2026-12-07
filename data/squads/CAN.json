@@ -3,7 +3,7 @@
   "team": "Canada",
   "espnTeamId": 206,
   "copa": 2026,
-  "atualizadoEm": "2026-11-30T18:16:27.792Z",
+  "atualizadoEm": "2026-12-07T18:22:07.195Z",
   "jogadores": [
     {
       "nome": "Maxime Crépeau",
@@ -56,7 +56,7 @@
     },
     {
       "nome": "Alfie Jones",
-      "posicao": "Meio-campista",
+      "posicao": "Defensor",
       "numero": 3,
       "idade": 29,
       "foto": "https://r2.thesportsdb.com/images/media/player/thumb/mmihis1628708983.jpg"
